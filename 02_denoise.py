@@ -3,8 +3,11 @@
 Speech Enhancement — MossFormer2_SE_48K (ClearVoice)
 
 Batch-denoises all WAV files in an input directory using the MossFormer2_SE_48K
-model from the ClearVoice library. Long files are processed in overlapping chunks
-with crossfade blending to avoid boundary artefacts.
+model from the ClearVoice library. MossFormer2 was chosen because F1 broadcast
+audio contains continuous high-energy car engine noise; it handled this noise
+type most cleanly without clipping or speech artefacts compared to alternatives
+(meta-demucs, DNS64, DeepFilterNet3). Long files are processed in overlapping
+chunks with crossfade blending to avoid boundary artefacts.
 
 Output: 48kHz, mono, int16 WAV files mirroring the input directory structure.
 A manifest.json is written to the output directory and updated incrementally so

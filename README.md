@@ -76,8 +76,12 @@ python 02_denoise.py
 # Single file test: --single audios/playlist/video.wav
 ```
 
-Uses MossFormer2_SE_48K (ClearVoice). Output is 48kHz, mono, int16 WAV.
-Long files are processed in 20-second chunks with 1-second crossfade overlap.
+Uses MossFormer2_SE_48K (ClearVoice). MossFormer2 was chosen because F1
+broadcast audio contains continuous high-energy car engine noise in the
+background; of the models evaluated, it handled this specific noise type
+most cleanly without introducing clipping or speech artefacts. Output is
+48kHz, mono, int16 WAV. Long files are processed in 20-second chunks with
+1-second crossfade overlap.
 
 ### Stage 3 — Diarize / VAD / Chunk
 
@@ -192,6 +196,9 @@ CPU; a GPU gives a ~10× speedup.
 batch. Interrupted runs can be restarted with the same command.
 
 **Silero VAD** — Downloaded via `torch.hub` on first run; requires internet.
+
+**MossFormer2** — The `clearvoice` library downloads the MossFormer2_SE_48K
+checkpoint on first run and caches it locally. Requires internet on first use.
 
 **Whisper models** — Downloaded from HuggingFace Hub on first use and cached
 locally by the `transformers` library.
