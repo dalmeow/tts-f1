@@ -1,0 +1,29 @@
+# Core
+torch
+torchaudio
+numpy
+scipy
+soundfile
+librosa
+tqdm
+
+# Stage 1 — scraping
+yt-dlp
+
+# Stage 2 — denoising
+clearvoice
+
+# Stage 3 — diarization & processing
+pyannote.audio
+
+# Stage 4 — ASR
+transformers
+
+# Stage 7 — speaker clustering
+umap-learn
+hdbscan
+scikit-learn
+matplotlib
+
+# Stage 8 — emotion labelling
+# scikit-learn (already listed above)

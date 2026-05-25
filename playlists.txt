@@ -1,0 +1,5 @@
+# YouTube Playlist Scraper - Playlist URLs
+# One URL per line. Lines starting with # are ignored.
+
+# Sky F1 Highlights - REPLACE THIS WITH YOUR ACTUAL PLAYLIST URL
+https://www.youtube.com/playlist?list=PLLpoN_u8SY6gLPaA-i4MIZCIyGA3Wf2Os
